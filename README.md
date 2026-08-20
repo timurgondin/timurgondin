@@ -1,8 +1,7 @@
 ## About
-🎓 Computer Science student at RUT (MIIT) <br>
+🎓 Computer Science student <br>
 💻 Focused on backend development with Go <br>
 🧠 Learning algorithms and system fundamentals <br>
-🚀 Open to backend internship opportunities <br>
 
 ### Tech stack
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
